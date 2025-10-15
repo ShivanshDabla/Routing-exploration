@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+*{
+    margin: o;
+    padding: 0;
+}
+
+#nav{
+    background-color: bisque;
+    color: black;
+    height: 10vh;
+    width: 100vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#option{
+    color: black;
+    height: 10vh;
+    width: 100vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+#btn{
+    margin: 10px 10px;
+    padding: 10px 10px;
+    background-color: aqua;
+    color: black;
+    border-radius: 5px;
+    width: 100px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
