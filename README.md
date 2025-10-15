@@ -1,16 +1,12 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🧩 React Dynamic Routing Demo
 
-Currently, two official plugins are available:
+A simple React project demonstrating React Router, dynamic routes, and navigation handling.
+This app displays multiple pages (Home, About, Contact, and Users) and shows user-specific data dynamically based on the route.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+<img width="1440" height="900" alt="Screenshot 2025-10-15 at 1 44 55 PM" src="https://github.com/user-attachments/assets/26d330a1-6b78-428c-b581-029604694498" />
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<img width="1440" height="900" alt="Screenshot 2025-10-15 at 1 45 04 PM" src="https://github.com/user-attachments/assets/27fe4d70-0806-4fc7-a887-61a4e7e4cb12" />
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
